@@ -26,3 +26,7 @@ body {
     color:green;
     background-color: red;
 }
+li {
+    padding: 5px;
+    font-weight: bold;
+}
